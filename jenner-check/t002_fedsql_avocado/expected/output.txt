@@ -1,0 +1,20 @@
+nb_cmd
+------
+     8
+nb_cmd
+------
+     8
+nb
+--
+ 4
+nb
+--
+ 4
+                                     Volume total par annee et region (PROC FEDSQL)                                     
+
+  Obs  YEAR  REGION  TOTALVOLUME_Y
+    1  2015  Albany           9555
+    2  2016  Albany          12090
+    3  2015  Boston          25400
+    4  2016  Boston          18500
+

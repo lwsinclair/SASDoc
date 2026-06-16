@@ -1,0 +1,40 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA avocas
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote avocas (8 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC FEDSQL
+NOTE: PROC FEDSQL: SELECT returned 1 rows.
+NOTE: PROC FEDSQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table nb_comd_avoc created.
+NOTE: PROC SQL statement used.
+NOTE: PROC FEDSQL
+NOTE: Table nb_comd_avoc2 created.
+NOTE: PROC FEDSQL: Created table 'nb_comd_avoc2' with 1 observations and 1 variables.
+NOTE: PROC FEDSQL statement used.
+NOTE: PROC FEDSQL
+NOTE: PROC FEDSQL: SELECT returned 1 rows.
+NOTE: PROC FEDSQL statement used.
+NOTE: PROC FEDSQL
+NOTE: PROC FEDSQL: SELECT returned 1 rows.
+NOTE: PROC FEDSQL statement used.
+NOTE: PROC FEDSQL
+NOTE: Table Nb_AV_Year_Reg created.
+NOTE: PROC FEDSQL: Created table 'Nb_AV_Year_Reg' with 4 observations and 3 variables.
+NOTE: PROC FEDSQL statement used.
+NOTE: PROC PRINT data=Nb_AV_Year_Reg
+
+NOTE: PROC PRINT completed: 4 observations printed, 3 variables

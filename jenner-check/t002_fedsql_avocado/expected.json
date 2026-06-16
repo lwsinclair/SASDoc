@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-16T04:16:00.464699+00:00",
+  "_captured_run_id": "r_019ecea45ab27e8292cff6d40b4822b6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC FEDSQL: Created table 'Nb_AV_Year_Reg' with 4 observations and 3 variables.",
+    "NOTE: PROC PRINT completed: 4 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

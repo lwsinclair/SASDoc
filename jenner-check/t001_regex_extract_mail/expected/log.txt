@@ -1,0 +1,40 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA mail_present_meetup
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote mail_present_meetup (10 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA mail_present_fct_classique
+
+
+NOTE: Read 10 rows from mail_present_meetup.
+NOTE: Wrote mail_present_fct_classique (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA mail_present_fct_classique1
+
+
+NOTE: Read 10 rows from mail_present_meetup.
+NOTE: Wrote mail_present_fct_classique1 (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA mail_present_prx_func
+
+
+NOTE: Read 10 rows from mail_present_meetup.
+NOTE: Wrote mail_present_prx_func (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=mail_present_prx_func
+
+NOTE: PROC PRINT completed: 10 observations printed, 4 variables

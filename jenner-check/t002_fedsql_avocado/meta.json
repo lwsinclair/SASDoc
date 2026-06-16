@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_fedsql_avocado",
+  "source_file": "00_Meetups/S2E2_Proc_FedSQL/code/Meet_up_fedsql.sas",
+  "source_blob_sha": "bcc55bb2982a66a0026833087b635f89d0c51bdf",
+  "source_commit": "1c0b04c6718ad32f669140fe51e53abb66b6eb9c",
+  "tier": "real_data",
+  "notes": "S2E2 PROC FEDSQL meetup. Original loads avocado.csv from GitHub via PROC HTTP onto a CAS session (casuser.avocas) and runs FedSQL/PROC SQL queries. autoexec.sas reconstructs WORK.avocas with the same columns (date, AveragePrice, TotalVolume, Type, Year, Region) so the author's FEDSQL queries run without a CAS session. Queries kept verbatim from the script: count(*) via PROC SQL and PROC FEDSQL, CREATE TABLE, WHERE Region='Albany', the <> mnemonic, and the year/region SUM(TotalVolume) GROUP BY 1,2 aggregation. Removed the singular 'option msglevel=i;' line (SAS uses plural OPTIONS) and the CAS-only load/casutil steps; FedSQL teaching logic preserved."
+}

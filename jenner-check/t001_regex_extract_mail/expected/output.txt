@@ -1,0 +1,14 @@
+                                Extraction par expressions regulieres (prxparse/prxposn)                                
+
+  Obs                ADRESSE_MAIL                PRENOM                   NOM               DOMAINE
+    1  marie.dupont@lincoln.fr     marie                 dupont                lincoln
+    2  jean.martin@lincoln.fr      jean                  martin                lincoln
+    3  sophie.bernard@example.com  sophie                bernard               example
+    4  lucas.petit@example.com     lucas                 petit                 example
+    5  emma.durand@lincoln.fr      emma                  durand                lincoln
+    6  hugo.moreau@example.com     hugo                  moreau                example
+    7  chloe.laurent@lincoln.fr    chloe                 laurent               lincoln
+    8  nathan.simon@example.com    nathan                simon                 example
+    9  inscription en attente
+   10  pas encore renseigne
+

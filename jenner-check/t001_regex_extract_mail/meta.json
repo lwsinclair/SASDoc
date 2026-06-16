@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_regex_extract_mail",
+  "source_file": "00_Meetups/S2E3_RegEx/20230126_regex_demo.sas",
+  "source_blob_sha": "6930b3daeea313e00d6dc61c43b41c1f49eb8f11",
+  "source_commit": "1c0b04c6718ad32f669140fe51e53abb66b6eb9c",
+  "tier": "real_data",
+  "notes": "S2E3 RegEx meetup demo: extracts prenom/nom/domaine from email addresses using classic SUBSTR/INDEX/FIND and then PRXPARSE/PRXMATCH/PRXPOSN. The original reads WORK.mail_present_meetup (loaded manually during the meetup); autoexec.sas reconstructs it with 8 .fr/.com addresses plus 2 non-email rows the script handles. Author's logic preserved verbatim; the intermediate no-op step using 'if _N_=1 then;' (a null-statement THEN) was omitted from this bundle."
+}
